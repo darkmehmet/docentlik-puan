@@ -23,6 +23,8 @@ Adres: https://darkmehmet.github.io/docentlik-puan/
 
 Kayıtlar yalnız kullanıcının tarayıcısında (localStorage) durur, hiçbir sunucuya gönderilmez. Başka cihazda görünmez; site verileri silinirse kaybolur. **Ayarlar ve yedek** bölümünden yedek indirip başka cihazda yükleyebilirsiniz.
 
+Renk (Çam, Lacivert, Petrol, Bordo, Mürdüm, Grafit) ve açık ya da koyu görünüm Ayarlar’dan seçilir.
+
 Yazı tipi: Figtree (SIL Open Font License 1.1).
 
 Bu hesap bir ön değerlendirmedir; resmi puanlama ÜAK ve jüri tarafından yapılır.
